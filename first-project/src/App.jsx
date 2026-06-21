@@ -9,8 +9,7 @@ const App = () => {
 <Navbar/>
 
 <Hero/>
-<Hero/>
-<Hero/>
+
 
     </div>
   )
